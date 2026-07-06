@@ -1,0 +1,2 @@
+# Vehicle-Number-Plate-Recognition-Using-Optical-Character-Recognition
+Vehicle Number Plate Recognition using OCR is a computer vision project that detects vehicle license plates from images and extracts the plate number using Optical Character Recognition.Built with Python and OpenCV,it provides accurate textrecognition for applications like trafficmonitoring,smart parking, toll collection, andvehicle access control.
